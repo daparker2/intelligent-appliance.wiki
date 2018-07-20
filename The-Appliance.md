@@ -1,0 +1,2 @@
+The appliance is an enclosure containing software, hardware, firmware, and gate level logic (GLL) to interface with various user appliances such as fans, speakers, displays, a mini fridge, heater, and other electro-mechanical interfaces intelligently by using a cloud based backend and FPGA-based daughter board. The purpose of the appliance is to apply machine learning techniques in an IoT-based application to determine which of the various user appliances a user needs by analyzing live sensor data and reporting it to the cloud.
+
