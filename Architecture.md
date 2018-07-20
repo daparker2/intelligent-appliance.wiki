@@ -16,13 +16,13 @@ This is a stub for our architecture page. The HW architecture is below. The SW a
              --------------
              | WLAN | PIO |
              --------------
-                       | 
+                       | PIO-based, possibly serial
              ----------------------------------------
              |  Daughter Board |      MCU           |   
              ----------------------------------------
              |   PIO/I2C/SPI   |    FPGA Module     |
              ----------------------------------------
-                               |
+                               | PIO-based, possibly serial
 --------------------------------------------------------------
 |                Appliance Enclosure                         |
 --------------------------------------------------------------
